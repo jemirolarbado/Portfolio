@@ -119,16 +119,16 @@ body {
   color: #f8f8f5;
   margin: 16px 0 8px;
 } 
+
 .PersonalThoughts p, 
 .badge-text {
   font-family: 'Silkscreen', monospace;
   color: #39ff14;
-  margin: 8px 0;
 }
-
 .sidebar-checkbox:checked ~ .PersonalThoughts {
   display: block;
 }
+
 .layout-container {
   display: flex;
   justify-content: flex-start;
@@ -139,16 +139,19 @@ body {
   margin-right: 0px;
   padding: 30px;
 }
+
 .LeftSide {
   flex: 1;
   max-width: 100%;
 }
+
 .LeftSide h2 {
   font-family: 'Silkscreen', monospace;
   color: #f8f8f5;
   margin: 32px 0 16px;
   font-size: 30px;
 }
+
 .LeftSide p {
   font-family: 'Silkscreen', monospace;
   color: #39ff14;
@@ -176,6 +179,7 @@ body {
   margin: 0;
   gap: 15px;
 }
+
 .Socials ul li a {
   font-family: 'Silkscreen', monospace;
   color: #39ff14;
@@ -186,9 +190,61 @@ body {
   border-radius: 4px;
   transition: all 0.2s ease-in-out;
 }
+
 .Socials ul li a:hover {
   background-color: #39ff14;
   color: #0b1120;
   box-shadow: 0px 0px 12px #39ff14;
   transform: translateY(-2px);
+}
+
+.ResumeSection {
+  background-color: #0b1120;
+  border: 3px solid #00d2ff;
+  box-shadow: 6px 6px 0px #000000;
+  border-radius: 6px;
+  padding: 24px;
+  max-width: 1050px;
+  margin: 0 0 30px 0;
+  box-sizing: border-box;
+  font-family: 'Silkscreen', monospace;
+  color: #f8f8f5;
+}
+
+.ResumeSection h2 {
+  color: #ffd700;
+  margin-top: 32px;
+  margin-bottom: 14px;
+  font-size: 1.8rem;
+  border-bottom: 2px solid #00d2ff;
+  padding-bottom: 8px;
+}
+
+.ResumeSection h2:first-child {
+  margin-top: 0;
+}
+
+.ResumeSection h3 {
+  color: #f8f8f5;
+  margin: 16px 0 6px;
+  font-size: 1.15rem;
+}
+
+.ResumeSection p {
+  color: #39ff14;
+  margin: 4px 0 10px 0;
+  margin-right: 0;
+  flex-shrink: 1;
+  line-height: 1.6;
+}
+
+.ResumeSection ul {
+  color: #39ff14;
+  margin: 6px 0 12px 0;
+  padding-left: 22px;
+  line-height: 1.6;
+}
+
+.ResumeSection li {
+  margin-bottom: 6px;
 }
